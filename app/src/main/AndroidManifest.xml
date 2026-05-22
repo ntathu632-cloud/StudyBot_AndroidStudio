@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StudyBot"
+        android:usesCleartextTraffic="false">
+
+        <!-- ① Entry point: Welcome / Onboarding -->
+        <activity
+            android:name=".view.WelcomeActivity"
+            android:exported="true"
+            android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ② Đăng nhập -->
+        <activity
+            android:name=".view.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+
+        <!-- ③ Đăng ký -->
+        <activity
+            android:name=".view.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+
+        <!-- ④ Home screen (hub) -->
+        <activity
+            android:name=".view.HomeActivity"
+            android:exported="false"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <!-- ⑤ Main chat screen -->
+        <activity
+            android:name=".view.MainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+
+        <!-- ⑥ Chat history -->
+        <activity
+            android:name=".view.HistoryActivity"
+            android:exported="false"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <!-- ⑦ Settings -->
+        <activity
+            android:name=".view.SettingsActivity"
+            android:exported="false"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <!-- ⑧ Study Plan list -->
+        <activity
+            android:name=".view.StudyPlanActivity"
+            android:exported="false"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <!-- ⑨ Study Plan detail (lesson list) -->
+        <activity
+            android:name=".view.PlanDetailActivity"
+            android:exported="false"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <!-- ⑩ Lesson detail (theory, code, exercises, AI) -->
+        <activity
+            android:name=".view.LessonDetailActivity"
+            android:exported="false"
+            android:windowSoftInputMode="stateHidden"/>
+
+        <!-- ⑪ User profile editor -->
+        <activity
+            android:name=".view.ProfileActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"/>
+
+    </application>
+
+</manifest>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+      Night-mode overrides for @color/ references used directly in layouts.
+      Theme attributes (?attr/colorXxx) are already handled by values-night/themes.xml.
+      This file handles the hardcoded @color/ references that don't auto-adapt.
+    -->
+
+    <!-- Primary accent — matches ?attr/colorPrimary via dark theme -->
+    <color name="color_primary">#C44040</color>
+    <color name="color_user_bubble">#C44040</color>
+
+    <!-- Card / container backgrounds -->
+    <color name="color_card_surface">#231F1F</color>
+    <color name="color_primary_container">#2B1818</color>
+    <color name="color_surface_variant">#231F1F</color>
+
+    <!-- Chat bubbles -->
+    <color name="color_bot_bubble">#1F1B1B</color>
+
+    <!-- Divider -->
+    <color name="color_outline_variant">#3A3030</color>
+
+    <!-- Error (softer on dark background) -->
+    <color name="color_error">#CF6679</color>
+
+</resources>

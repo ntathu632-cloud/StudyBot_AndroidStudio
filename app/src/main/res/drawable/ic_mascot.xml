@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Antenna stem -->
+    <path
+        android:fillColor="#9B0F06"
+        android:pathData="M97,30 L97,10 L103,10 L103,30 Z"/>
+
+    <!-- Antenna ball -->
+    <path
+        android:fillColor="#D96C47"
+        android:pathData="M91,10 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0"/>
+
+    <!-- Head: rounded square -->
+    <path
+        android:fillColor="#9B0F06"
+        android:pathData="M57,30 L143,30 Q165,30 165,52 L165,148 Q165,170 143,170 L57,170 Q35,170 35,148 L35,52 Q35,30 57,30 Z"/>
+
+    <!-- Left ear bump -->
+    <path
+        android:fillColor="#6E0B05"
+        android:pathData="M24,82 Q20,82 20,86 L20,114 Q20,118 24,118 L35,118 L35,82 Z"/>
+
+    <!-- Right ear bump -->
+    <path
+        android:fillColor="#6E0B05"
+        android:pathData="M176,82 Q180,82 180,86 L180,114 Q180,118 176,118 L165,118 L165,82 Z"/>
+
+    <!-- Screen / face: white rounded panel -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,58 L144,58 Q154,58 154,68 L154,136 Q154,146 144,146 L56,146 Q46,146 46,136 L46,68 Q46,58 56,58 Z"/>
+
+    <!-- Left eye (accent circle) -->
+    <path
+        android:fillColor="#D96C47"
+        android:pathData="M68,97 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"/>
+
+    <!-- Right eye (accent circle) -->
+    <path
+        android:fillColor="#D96C47"
+        android:pathData="M104,97 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"/>
+
+    <!-- Left pupil (white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,94 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"/>
+
+    <!-- Right pupil (white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M114,94 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"/>
+
+    <!-- Smile arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#9B0F06"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M68,122 Q100,140 132,122"/>
+
+    <!-- Shine on left eye -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:alpha="0.6"
+        android:pathData="M76,91 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+
+    <!-- Shine on right eye -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:alpha="0.6"
+        android:pathData="M112,91 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+
+    <!-- Status LEDs (accent) -->
+    <path
+        android:fillColor="#D96C47"
+        android:alpha="0.7"
+        android:pathData="M96,157 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+    <path
+        android:fillColor="#D96C47"
+        android:alpha="0.45"
+        android:pathData="M108,157 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+    <path
+        android:fillColor="#D96C47"
+        android:alpha="0.45"
+        android:pathData="M84,157 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+
+</vector>

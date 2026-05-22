@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Bottom sheet cho long-press tin nhắn.
+  Thiết kế tối giản: chỉ text, không icon, spacing rộng, giống ChatGPT/Notion mobile.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="20dp">
+
+    <!-- Drag handle -->
+    <View
+        android:layout_width="32dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="14dp"
+        android:background="@drawable/bg_drag_handle"/>
+
+    <!-- Preview: 2 dòng đầu tin nhắn, muted -->
+    <TextView
+        android:id="@+id/tvMsgPreview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="12dp"
+        android:textSize="13sp"
+        android:textColor="?attr/colorOutline"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:lineSpacingExtra="2dp"/>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/color_outline_variant"
+        android:alpha="0.5"
+        android:layout_marginBottom="2dp"/>
+
+    <!-- Sao chép -->
+    <TextView
+        android:id="@+id/actionCopy"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sao chép"
+        android:textSize="15.5sp"
+        android:textColor="?attr/colorOnSurface"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:background="?attr/selectableItemBackground"/>
+
+    <!-- Trả lời lại / Thử lại (text được set trong code) -->
+    <TextView
+        android:id="@+id/actionReply"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trả lời lại"
+        android:textSize="15.5sp"
+        android:textColor="?attr/colorOnSurface"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:background="?attr/selectableItemBackground"/>
+
+    <!-- Chia sẻ -->
+    <TextView
+        android:id="@+id/actionShare"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chia sẻ"
+        android:textSize="15.5sp"
+        android:textColor="?attr/colorOnSurface"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:background="?attr/selectableItemBackground"/>
+
+    <!-- Lưu lại -->
+    <TextView
+        android:id="@+id/actionSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Lưu lại"
+        android:textSize="15.5sp"
+        android:textColor="?attr/colorOnSurface"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp"
+        android:background="?attr/selectableItemBackground"/>
+
+</LinearLayout>

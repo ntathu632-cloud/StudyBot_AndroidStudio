@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Bot message: clean vertical layout (avatar+name row → full-width content).
+  Không dùng bubble nền đậm — giống ChatGPT / Claude / Gemini.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/color_bot_bubble"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="6dp">
+
+    <!-- Header: avatar + bot name (compact, same row) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="5dp">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_bot_avatar"
+            android:tint="?attr/colorPrimary"
+            android:contentDescription="StudyBot"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="StudyBot IT"
+            android:textSize="11sp"
+            android:textColor="?attr/colorPrimary"
+            android:textStyle="bold"
+            android:alpha="0.85"
+            android:layout_marginStart="6dp"/>
+
+    </LinearLayout>
+
+    <!--
+      WebView: chiếm full width với indent nhỏ bên trái để align với tên bot.
+      indent = avatar(26) + gap(8) + marginStart(4) = 38dp
+    -->
+    <WebView
+        android:id="@+id/webViewMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="24dp"
+        android:scrollbars="none"
+        android:overScrollMode="never"
+        android:longClickable="true"
+        android:focusable="true"/>
+
+    <!-- Footer: timestamp + copy icon — căn trái, cùng hàng -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="4dp">
+
+        <TextView
+            android:id="@+id/tvTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="10sp"
+            android:textColor="?attr/colorOutline"/>
+
+        <!-- Luôn hiện — sao chép toàn bộ tin nhắn -->
+        <ImageView
+            android:id="@+id/btnCopy"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:src="@drawable/ic_copy"
+            android:tint="?attr/colorOutline"
+            android:padding="4dp"
+            android:alpha="0.7"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:layout_marginStart="5dp"
+            android:contentDescription="Sao chép"/>
+
+        <!-- Chỉ hiện khi tin nhắn là lỗi kết nối -->
+        <TextView
+            android:id="@+id/btnRetry"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Thử lại"
+            android:textSize="11.5sp"
+            android:textColor="?attr/colorPrimary"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:layout_marginStart="4dp"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+
+</LinearLayout>
